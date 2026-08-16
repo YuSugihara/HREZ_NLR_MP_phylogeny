@@ -4,10 +4,9 @@ This repository documents the phylogenetic analyses of (1) HREZ, Tm-2², and pla
 
 ## Repository contents
 
-- [HREZ and Tm-2² NLR phylogeny](NLR/README.md): data, scripts, results, and workflow in [`NLR/`](NLR/)
-- [*Virgaviridae* movement protein phylogeny](MP/README.md): data, scripts, results, and workflow in [`MP/`](MP/)
-
-The [full-length HREZ protein sequence](NLR/data/inputs/hrez/HREZ_full_length_protein.fasta) is provided in FASTA format.
+- [HREZ and Tm-2² NLR phylogeny](NLR/)
+- [*Virgaviridae* movement protein phylogeny](MP/)
+- [Full-length HREZ protein sequence](NLR/data/inputs/hrez/HREZ_full_length_protein.fasta)
 
 ## Software used
 
