@@ -9,7 +9,7 @@ This repository documents the phylogenetic analyses of (1) HREZ, Tm-2², and pla
 
 The [full-length HREZ protein sequence](NLR/data/inputs/hrez/HREZ_full_length_protein.fasta) is provided in FASTA format.
 
-## Software requirements
+## Software used
 
 | Tool | Version |
 | --- | ---: |
