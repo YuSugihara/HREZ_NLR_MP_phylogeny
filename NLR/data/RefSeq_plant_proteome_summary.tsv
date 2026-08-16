@@ -1,0 +1,16 @@
+dataset_id	organism	family	phylogenetic_role	assembly_accession	assembly_url	nbarc_records_in_source	nlr_proteins_status_nlr	nbarc_records_merged	nbarc_records_250_400_aa	representatives_in_final_tree
+GCF_001406875.1	Solanum pennellii	Solanaceae	Ingroup (Solanaceae)	GCF_001406875.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001406875.1/	232	216	231	214	141
+GCF_000188115.5	Solanum lycopersicum	Solanaceae	Ingroup (Solanaceae)	GCF_000188115.5	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000188115.5/	253	244	250	228	163
+GCF_002878395.1	Capsicum annuum	Solanaceae	Ingroup (Solanaceae)	GCF_002878395.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002878395.1/	641	632	639	533	347
+GCF_019175385.1	Lycium barbarum	Solanaceae	Ingroup (Solanaceae)	GCF_019175385.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019175385.1/	620	596	613	565	245
+GCF_001879085.1	Nicotiana attenuata	Solanaceae	Ingroup (Solanaceae)	GCF_001879085.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001879085.1/	231	228	230	200	130
+GCF_947179165.1	Solanum dulcamara	Solanaceae	Ingroup (Solanaceae)	GCF_947179165.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_947179165.1/	313	301	312	298	157
+GCF_019186545.1	Solanum stenotomum	Solanaceae	Ingroup (Solanaceae)	GCF_019186545.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_019186545.1/	595	581	593	524	419
+GCF_029784015.1	Lycium ferocissimum	Solanaceae	Ingroup (Solanaceae)	GCF_029784015.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_029784015.1/	332	320	325	272	189
+GCF_000226075.1	Solanum tuberosum	Solanaceae	Ingroup (Solanaceae)	GCF_000226075.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000226075.1/	528	519	526	444	305
+GCF_000393655.1	Nicotiana sylvestris	Solanaceae	Ingroup (Solanaceae)	GCF_000393655.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000393655.1/	549	546	548	495	260
+GCF_000390325.2	Nicotiana tomentosiformis	Solanaceae	Ingroup (Solanaceae)	GCF_000390325.2	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000390325.2/	469	463	467	431	208
+GCF_900185275.1	Solanum verrucosum	Solanaceae	Ingroup (Solanaceae)	GCF_900185275.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_900185275.1/	278	271	277	255	248
+GCF_003713225.1	Coffea arabica	Rubiaceae	Outgroup	GCF_003713225.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003713225.1/	1830	1822	1823	1653	883
+GCF_001879475.1	Ipomoea nil	Convolvulaceae	Outgroup	GCF_001879475.1	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_001879475.1/	790	762	786	670	453
+GCF_000001735.4	Arabidopsis thaliana	Brassicaceae	Outgroup	GCF_000001735.4	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/	435	426	431	388	178

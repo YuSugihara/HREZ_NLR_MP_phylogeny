@@ -1,0 +1,268 @@
+IQ-TREE 2.3.6 built Dec 12 2024
+
+Input file name: 25-02-28_Virgaviridae_32MPs.full_length.glob_aln.nt.fasta
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 367681
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 32 sequences with 1272 nucleotide sites
+Number of constant sites: 224 (= 17.6101% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 224 (= 17.6101% of all sites)
+Number of parsimony informative sites: 860
+Number of distinct site patterns: 1035
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+R4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+GTR+F+R4         -24570.860   49291.720 +    0.416   49301.251 +    0.457   49677.845 +    0.696
+TVM+F+R4         -24575.598   49299.197 -   0.0099   49308.470 -   0.0124   49680.174 +    0.217
+GTR+F+I+R4       -24569.854   49291.708 +    0.418   49301.502 +    0.403   49682.982 +   0.0534
+TVM+F+I+R4       -24574.498   49298.996 -   0.0109   49308.528 -    0.012   49685.122 -   0.0183
+GTR+F+I+G4       -24589.683   49321.365 - 1.52e-07   49329.885 - 2.77e-07   49686.898 -  0.00754
+TVM+F+I+G4       -24593.471   49326.942 - 9.35e-09   49335.219 - 1.92e-08   49687.327 -  0.00608
+GTR+F+R5         -24570.492   49294.983 +   0.0814   49305.043 +   0.0686   49691.406 - 0.000791
+GTR+F+G4         -24597.478   49334.956 -  1.7e-10   49343.232 -  3.5e-10   49695.340 - 0.000111
+GTR+F+I+R5       -24569.745   49295.489 +   0.0632   49305.819 -   0.0466   49697.060 - 4.68e-05
+TIM3+F+R4        -24591.175   49328.349 - 4.63e-09   49337.368 - 6.57e-09   49704.178 - 1.33e-06
+TPM3u+F+R4       -24596.219   49336.439 -  8.1e-11   49345.206 -  1.3e-10   49707.120 - 3.06e-07
+TIM3+F+I+R4      -24590.332   49328.665 - 3.95e-09   49337.938 - 4.94e-09   49709.642 - 8.67e-08
+GTR+F+I+R3       -24590.612   49329.224 - 2.99e-09   49338.497 - 3.73e-09   49710.202 - 6.56e-08
+GTR+F+R3         -24594.978   49335.956 - 1.03e-10   49344.974 - 1.46e-10   49711.785 - 2.97e-08
+TPM3u+F+I+R4     -24595.243   49336.486 - 7.91e-11   49345.505 - 1.12e-10   49712.315 - 2.28e-08
+TIM3+F+I+G4      -24610.561   49359.122 - 9.61e-16   49367.159 - 2.23e-15   49714.358 - 8.21e-09
+TPM3u+F+I+G4     -24614.566   49365.132 - 4.76e-17   49372.932 - 1.24e-16   49715.219 - 5.34e-09
+TIM2+F+R4        -24615.760   49377.520 - 9.73e-20   49386.538 - 1.38e-19   49753.349 -  2.8e-17
+TPM2u+F+R4       -24619.602   49383.203 - 5.67e-21   49391.971 - 9.13e-21   49753.884 - 2.14e-17
+TPM2u+F+I+G4     -24636.880   49409.760 - 9.71e-27   49417.560 - 2.53e-26   49759.847 - 1.09e-18
+TIM2+F+I+R4      -24615.515   49379.029 - 4.57e-20   49388.303 - 5.72e-20   49760.007 -    1e-18
+TPM2u+F+I+R4     -24619.308   49384.616 -  2.8e-21   49393.634 - 3.97e-21   49760.445 - 8.06e-19
+TIM2+F+I+G4      -24634.425   49406.849 - 4.16e-26   49414.886 - 9.65e-26   49762.085 - 3.55e-19
+TN+F+R4          -24634.933   49413.866 - 1.25e-27   49422.633 - 2.01e-27   49784.547 - 4.71e-24
+HKY+F+R4         -24639.147   49420.293 - 5.01e-29   49428.813 - 9.13e-29   49785.826 - 2.48e-24
+TIM+F+R4         -24634.567   49415.134 - 6.61e-28   49424.152 - 9.39e-28   49790.963 -  1.9e-25
+TN+F+I+R4        -24634.843   49415.686 - 5.01e-28   49424.705 - 7.12e-28   49791.515 - 1.44e-25
+K3Pu+F+R4        -24638.846   49421.692 - 2.49e-29   49430.460 - 4.01e-29   49792.373 - 9.41e-26
+HKY+F+I+R4       -24638.925   49421.849 -  2.3e-29   49430.616 -  3.7e-29   49792.530 -  8.7e-26
+HKY+F+I+G4       -24657.058   49448.117 - 4.55e-35   49455.685 - 1.33e-34   49793.056 - 6.69e-26
+TN+F+I+G4        -24654.319   49444.638 - 2.59e-34   49452.438 - 6.77e-34   49794.725 -  2.9e-26
+TIM+F+I+R4       -24634.465   49416.930 - 2.69e-28   49426.203 - 3.37e-28   49797.908 - 5.91e-27
+K3Pu+F+I+R4      -24638.665   49423.330 -  1.1e-29   49432.349 - 1.56e-29   49799.159 - 3.16e-27
+K3Pu+F+I+G4      -24656.706   49449.413 - 2.38e-35   49457.213 - 6.21e-35   49799.500 - 2.67e-27
+TIM+F+I+G4       -24653.917   49445.835 - 1.42e-34   49453.871 -  3.3e-34   49801.070 - 1.22e-27
+GTR+F+I+R2       -24672.468   49488.936 - 6.23e-44   49497.704 -    1e-43   49859.617 - 2.35e-40
+GTR+F+R2         -24729.500   49601.000 - 2.88e-68   49609.520 - 5.25e-68   49966.532 - 1.43e-63
+TIM2e+R4         -24772.819   49685.639 -  1.2e-86   49693.915 - 2.48e-86   50046.023 - 7.84e-81
+TIM2e+I+G4       -24787.549   49707.098 - 2.64e-91   49714.437 - 8.67e-91   50046.889 - 5.08e-81
+TIM2e+I+R4       -24772.288   49686.576 - 7.54e-87   49695.096 - 1.37e-86   50052.108 - 3.74e-82
+SYM+R4           -24769.583   49683.167 - 4.14e-86   49691.934 - 6.67e-86   50053.848 - 1.57e-82
+SYM+I+G4         -24784.871   49705.743 - 5.19e-91   49713.543 - 1.36e-90   50055.830 - 5.81e-83
+SYM+I+R4         -24769.234   49684.468 - 2.16e-86   49693.486 - 3.07e-86   50060.297 - 6.23e-84
+TPM2+R4          -24788.702   49715.403 - 4.14e-93   49723.440 - 9.62e-93   50070.639 - 3.54e-86
+TPM2+I+R4        -24788.423   49716.846 - 2.01e-93   49725.122 - 4.15e-93   50077.230 - 1.31e-87
+TVMe+R4          -24785.425   49712.850 - 1.49e-92   49721.370 - 2.71e-92   50078.383 - 7.37e-88
+TPM2+I+G4        -24808.090   49746.180 - 8.6e-100   49753.295 - 3.16e-99   50080.823 - 2.18e-88
+TVMe+I+R4        -24785.641   49715.282 -  4.4e-93   49724.050 - 7.09e-93   50085.963 - 1.66e-89
+TVMe+I+G4        -24805.475   49744.949 - 1.59e-99   49752.517 - 4.67e-99   50089.888 - 2.34e-90
+TIMe+R4          -24801.159   49742.318 - 5.93e-99   49750.595 - 1.22e-98   50102.702 - 3.86e-93
+TNe+R4           -24804.879   49747.758 - 3.91e-100   49755.795 - 9.06e-100   50102.994 - 3.33e-93
+TIM3e+R4         -24802.187   49744.375 - 2.12e-99   49752.651 - 4.36e-99   50104.759 - 1.38e-93
+TIMe+I+G4        -24817.464   49766.928 - 2.69e-104   49774.267 - 8.83e-104   50106.719 - 5.18e-94
+TNe+I+G4         -24821.237   49772.473 - 1.68e-105   49779.588 - 6.18e-105   50107.116 - 4.25e-94
+TIMe+I+R4        -24800.485   49742.970 - 4.28e-99   49751.490 -  7.8e-99   50108.503 - 2.12e-94
+TNe+I+R4         -24804.102   49748.204 - 3.12e-100   49756.481 - 6.43e-100   50108.588 - 2.03e-94
+TIM3e+I+G4       -24819.104   49770.208 - 5.21e-105   49777.547 - 1.71e-104   50109.998 -    1e-94
+TIM3e+I+R4       -24801.768   49745.536 - 1.19e-99   49754.056 - 2.16e-99   50111.068 - 5.88e-95
+K3P+R4           -24815.454   49768.908 - 9.98e-105   49776.944 - 2.32e-104   50124.143 - 8.52e-98
+K2P+R4           -24819.250   49774.501 - 6.09e-106   49782.301 - 1.59e-105   50124.588 - 6.82e-98
+TPM3+R4          -24816.624   49771.249 - 3.1e-105   49779.285 - 7.18e-105   50126.484 - 2.64e-98
+K3P+I+R4         -24815.134   49770.268 - 5.05e-105   49778.545 - 1.04e-104   50130.652 - 3.29e-99
+K2P+I+R4         -24818.822   49775.644 - 3.44e-106   49783.680 - 7.98e-106   50130.879 - 2.94e-99
+TPM3+I+R4        -24816.716   49773.433 - 1.04e-105   49781.709 - 2.14e-105   50133.817 - 6.76e-100
+K3P+I+G4         -24836.342   49802.685 - 4.62e-112   49809.799 - 1.7e-111   50137.327 - 1.17e-100
+K2P+I+G4         -24840.187   49808.375 - 2.68e-113   49815.268 - 1.1e-112   50137.869 - 8.91e-101
+TPM3+I+G4        -24838.237   49806.475 - 6.94e-113   49813.589 - 2.55e-112   50141.117 - 1.76e-101
+F81+F+R4         -24907.592   49955.183 - 3.55e-145   49963.459 - 7.3e-145   50315.567 - 2.31e-139
+F81+F+I+R4       -24908.260   49958.519 - 6.69e-146   49967.039 - 1.22e-145   50324.052 - 3.32e-141
+F81+F+I+G4       -24928.946   49989.892 - 1.03e-152   49997.231 - 3.39e-152   50329.683 - 1.99e-142
+JC+R4            -25062.199   50258.398 - 5.1e-211   50265.966 - 1.5e-210   50603.337 - 7.5e-202
+JC+I+R4          -25062.238   50260.476 - 1.8e-211   50268.277 - 4.71e-211   50610.564 - 2.02e-203
+JC+I+G4          -25082.431   50290.863 - 4.55e-218   50297.538 - 2.08e-217   50615.209 - 1.98e-204
+GTR+F+I          -25375.450   50890.899 -        0   50899.176 -        0   51251.283 -        0
+GTR+F            -25549.455   51236.911 -        0   51244.947 -        0   51592.147 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+R4
+
+Rate parameter R:
+
+  A-C: 3.0822
+  A-G: 4.2480
+  A-T: 1.6300
+  C-G: 2.1298
+  C-T: 5.2043
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.296
+  pi(C) = 0.1594
+  pi(G) = 0.2548
+  pi(T) = 0.2898
+
+Rate matrix Q:
+
+  A    -1.017     0.244    0.5378    0.2347
+  C    0.4533    -1.472    0.2696    0.7495
+  G    0.6248    0.1686   -0.9374     0.144
+  T    0.2397    0.4121    0.1266   -0.7784
+
+Model of rate heterogeneity: FreeRate with 4 categories
+Site proportion and rates:  (0.1093,0.05685) (0.3616,0.3172) (0.3073,0.9585) (0.2218,2.635)
+
+ Category  Relative_rate  Proportion
+  1         0.05685        0.1093
+  2         0.3172         0.3616
+  3         0.9585         0.3073
+  4         2.635          0.2218
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -24570.7532 (s.e. 502.5418)
+Unconstrained log-likelihood (without tree): -8471.8941
+Number of free parameters (#branches + #model parameters): 75
+Akaike information criterion (AIC) score: 49291.5064
+Corrected Akaike information criterion (AICc) score: 49301.0382
+Bayesian information criterion (BIC) score: 49677.6324
+
+Total tree length (sum of branch lengths): 28.1870
+Sum of internal branch lengths: 12.4423 (44.1420% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'oat_golden_stripe_virus' is drawn at root
+Numbers in parentheses are SH-aLRT support (%)
+
++---oat_golden_stripe_virus
+|
++----Chinese_wheat_mosaic_virus
+|
+|                                              +--yellow_tailflower_mild_mottle_virus
+|                                           +--| (97.3)
+|                                           |  |  +--Obuda_pepper_virus
+|                                           |  +--| (100)
+|                                           |     +--paprika_mild_mottle_virus
+|                                      +----| (100)
+|                                      |    |     +--Brugmansia_mild_mottle_virus
+|                                      |    |  +--| (95.2)
+|                                      |    |  |  +--tobacco_mild_green_mosaic_virus
+|                                      |    +--| (17.3)
+|                                      |       |           +--pepper_mild_mottle_virus
+|                                      |       |        +--| (100)
+|                                      |       |        |  +--tropical_soda_apple_mosaic_virus
+|                                      |       |     +--| (33.9)
+|                                      |       |     |  |           +--tomato_brown_rugose_fruit_virus
+|                                      |       |     |  |        +--| (99.3)
+|                                      |       |     |  |        |  |  +--Rehmannia_mosaic_virus
+|                                      |       |     |  |        |  +--| (100)
+|                                      |       |     |  |        |     +--tobacco_mosaic_virus
+|                                      |       |     |  |     +--| (47.1)
+|                                      |       |     |  |     |  +--tomato_mottle_mosaic_virus
+|                                      |       |     |  |  +--| (99.5)
+|                                      |       |     |  |  |  +--tomato_mosaic_virus
+|                                      |       |     |  +--| (100)
+|                                      |       |     |     +--bell_pepper_mottle_virus
+|                                      |       |  +--| (97.2)
+|                                      |       |  |  +--Odontoglossum_ringspot_virus
+|                                      |       +--| (89.2)
+|                                      |          +---tobacco_latent_virus__Nigerian_tobacco_latent_virus
+|                                   +--| (89.3)
+|                                   |  |        +--ribgrass_mosaic_virus
+|                                   |  |     +--| (86)
+|                                   |  |     |  +--turnip_vein-clearing_virus
+|                                   |  |  +--| (99.8)
+|                                   |  |  |  |  +--wasabi_mottle_virus
+|                                   |  |  |  +--| (61.1)
+|                                   |  |  |     +--youcai_mosaic_virus__oil-seed_rape_mosaic_virus
+|                                   |  +--| (98.9)
+|                                   |     +----Streptocarpus_flower_break_virus
+|                             +-----| (86.5)
+|                             |     |     +------------------cactus_mild_mottle_virus
+|                             |     |  +--| (88.4)
+|                             |     |  |  |  +-------------sunn-hemp_mosaic_virus
+|                             |     |  |  +--| (54.3)
+|                             |     |  |     |  +--------Hibiscus_latent_Fort_Pierce_virus
+|                             |     |  |     +--| (64.8)
+|                             |     |  |        +-------------passion_fruit_mosaic_virus
+|                             |     +--| (63.5)
+|                             |        |  +--------Frangipani_mosaic_virus
+|                             |        +--| (91)
+|                             |           |     +----Kyuri_green_mottle_mosaic_virus
+|                             |           +-----| (99.9)
+|                             |                 +--cucumber_green_mottle_mosaic_virus
++-----------------------------| (100)
+                              |                          +--pepper_ringspot_virus
+                              |                       +--| (68.1)
+                              |                       |  +--pea_early-browning_virus
+                              +-----------------------| (99.7)
+                                                      +---tobacco_rattle_virus
+
+Tree in newick format:
+
+(oat_golden_stripe_virus:0.4618811430,Chinese_wheat_mosaic_virus:0.6208327222,(((((yellow_tailflower_mild_mottle_virus:0.2787990297,(Obuda_pepper_virus:0.1896544635,paprika_mild_mottle_virus:0.1707486815)100:0.1847654764)97.3:0.1344163927,((Brugmansia_mild_mottle_virus:0.3521778652,tobacco_mild_green_mosaic_virus:0.3053355259)95.2:0.1110751441,((((pepper_mild_mottle_virus:0.2466149073,tropical_soda_apple_mosaic_virus:0.1179053393)100:0.1866516199,((((tomato_brown_rugose_fruit_virus:0.1377036491,(Rehmannia_mosaic_virus:0.1546352928,tobacco_mosaic_virus:0.1163715856)100:0.1626875209)99.3:0.1093705066,tomato_mottle_mosaic_virus:0.2335781703)47.1:0.0253074101,tomato_mosaic_virus:0.1462184263)99.5:0.1251780247,bell_pepper_mottle_virus:0.1925239411)100:0.2394180243)33.9:0.0640576268,Odontoglossum_ringspot_virus:0.4350663828)97.2:0.1454460825,tobacco_latent_virus__Nigerian_tobacco_latent_virus:0.5138432224)89.2:0.1307806420)17.3:0.0102931636)100:0.6673641806,(((ribgrass_mosaic_virus:0.0991703785,turnip_vein-clearing_virus:0.0856185846)86:0.0428228002,(wasabi_mottle_virus:0.0816573789,youcai_mosaic_virus__oil-seed_rape_mosaic_virus:0.1024948483)61.1:0.0377759486)99.8:0.3870493987,Streptocarpus_flower_break_virus:0.6120563777)98.9:0.4237284685)89.3:0.3386847527,((cactus_mild_mottle_virus:2.2524053918,(sunn-hemp_mosaic_virus:1.6371779146,(Hibiscus_latent_Fort_Pierce_virus:1.0681423488,passion_fruit_mosaic_virus:1.6799903633)64.8:0.1792239010)54.3:0.1848796958)88.4:0.3275461601,(Frangipani_mosaic_virus:1.1087997984,(Kyuri_green_mottle_mosaic_virus:0.5798056687,cucumber_green_mottle_mosaic_virus:0.4323477599)99.9:0.7394643762)91:0.2825328517)63.5:0.1015336577)86.5:0.6818788126,((pepper_ringspot_virus:0.3856893236,pea_early-browning_virus:0.3907091499)68.1:0.1772529126,tobacco_rattle_virus:0.5547478418)99.7:2.7940842768)100:3.4470398065);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 25-02-28_Virgaviridae_32MPs.full_length.glob_aln.nt.fasta.treefile -m "GTR{3.08224,4.24802,1.63001,2.1298,5.20432}+F{0.29602,0.159353,0.254785,0.289842}+R4{0.109253,0.05685,0.361593,0.317244,0.307306,0.958467,0.221848,2.63484}" --length 1272
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 25-02-28_Virgaviridae_32MPs.full_length.glob_aln.nt.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 25-02-28_Virgaviridae_32MPs.full_length.glob_aln.nt.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Mar  3 17:56:35 2025
+Total CPU time used: 0.707788 seconds (0h:0m:0s)
+Total wall-clock time used: 0.352911 seconds (0h:0m:0s)
+

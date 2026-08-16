@@ -1,0 +1,16 @@
+accession	species	nbarc_records	nlr_rows_in_tsv	selected_nbarc_records	skipped_nbarc_records
+GCF_001406875.1	Solanum pennellii	232	216	231	1
+GCF_000188115.5	Solanum lycopersicum	253	244	250	3
+GCF_002878395.1	Capsicum annuum	641	632	639	2
+GCF_019175385.1	Lycium barbarum	620	596	613	7
+GCF_001879085.1	Nicotiana attenuata	231	228	230	1
+GCF_947179165.1	Solanum dulcamara	313	301	312	1
+GCF_019186545.1	Solanum stenotomum	595	581	593	2
+GCF_029784015.1	Lycium ferocissimum	332	320	325	7
+GCF_000226075.1	Solanum tuberosum	528	519	526	2
+GCF_000393655.1	Nicotiana sylvestris	549	546	548	1
+GCF_000390325.2	Nicotiana tomentosiformis	469	463	467	2
+GCF_900185275.1	Solanum verrucosum	278	271	277	1
+GCF_003713225.1	Coffea arabica	1830	1822	1823	7
+GCF_001879475.1	Ipomoea nil	790	762	786	4
+GCF_000001735.4	Arabidopsis thaliana	435	426	431	4

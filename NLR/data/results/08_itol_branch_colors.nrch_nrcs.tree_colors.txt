@@ -1,0 +1,5 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+Ipomoea_nil_XP_019164171.1_CNLNL_1|Solanum_verrucosum_XP_049370588.1_CNL	clade	#3F7F4C	normal	2
+Coffea_arabica_XP_027091590.1_CNL|Nicotiana_sylvestris_XP_009766585.1_BCNL	clade	#5B4E9A	normal	2

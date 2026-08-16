@@ -1,0 +1,15 @@
+GCF_001406875.1	Solanum pennellii
+GCF_000188115.5	Solanum lycopersicum
+GCF_002878395.1	Capsicum annuum
+GCF_019175385.1	Lycium barbarum
+GCF_001879085.1	Nicotiana attenuata
+GCF_947179165.1	Solanum dulcamara
+GCF_019186545.1	Solanum stenotomum
+GCF_029784015.1	Lycium ferocissimum
+GCF_000226075.1	Solanum tuberosum
+GCF_000393655.1	Nicotiana sylvestris
+GCF_000390325.2	Nicotiana tomentosiformis
+GCF_900185275.1	Solanum verrucosum
+GCF_003713225.1	Coffea arabica
+GCF_001879475.1	Ipomoea nil
+GCF_000001735.4	Arabidopsis thaliana
