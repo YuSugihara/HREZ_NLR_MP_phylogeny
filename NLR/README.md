@@ -146,3 +146,25 @@ Outputs:
 ## Step 09: Visualize in iTOL
 
 Upload the midpoint-rooted tree from Step 06 to [iTOL v6](https://itol.embl.de/), followed by the tip-symbol file from Step 07 and the tree-color file from Step 08.
+
+## Step 10: Extract and plot zoomed-in HREZ and Tm-2² branches
+
+Extract the Solanaceae branches containing HREZ (78 tips, branch support = 0.999) and Tm-2² (40 tips, branch support = 1.0) from the midpoint-rooted tree while preserving the original topology, branch lengths, and branch support values, and plot the zoomed-in views.
+
+```bash
+python3 NLR/scripts/10_extract_hrez_tm2_branches.py \
+  --input-tree NLR/data/results/06_merged_refseq_hrez_refplant_nbarc.len250-400.dedup.famsa_aln.clip.vft.midpoint_rooted.tree \
+  --output-dir NLR/data/results
+
+Rscript NLR/scripts/10_plot_hrez_tm2_branches.R \
+  NLR/data/results \
+  NLR/data/results/10_HREZ_Tm2_branches
+```
+
+Outputs:
+
+- [`10_HREZ_branch.nwk`](data/results/10_HREZ_branch.nwk)
+- [`10_HREZ_branch_annotations.tsv`](data/results/10_HREZ_branch_annotations.tsv)
+- [`10_Tm2_branch.nwk`](data/results/10_Tm2_branch.nwk)
+- [`10_Tm2_branch_annotations.tsv`](data/results/10_Tm2_branch_annotations.tsv)
+- `10_HREZ_Tm2_branches.pdf` and `10_HREZ_Tm2_branches.svg` (generated when running the R plotting script)

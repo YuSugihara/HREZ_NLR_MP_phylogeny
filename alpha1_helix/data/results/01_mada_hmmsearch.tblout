@@ -1,0 +1,15 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NbNRC4c              -          CC_motif_1           -            1.9e-11   31.5   2.3   5.4e-11   30.1   1.1   2.6   2   0   0   2   2   2   1 -
+Tm2^2                -          CC_motif_1           -              1e-06   16.7   0.1     3e-06   15.3   0.1   1.9   1   0   0   1   1   1   1 -
+HREZ                 -          CC_motif_1           -               0.12    0.9   0.1       1.3   -2.3   0.1   2.0   1   0   0   1   1   1   0 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      alpha1_helix/data/inputs/elife-49956-supp2-v2.hmm
+# Target file:     alpha1_helix/data/inputs/NbNRC4c_HREZ_Tm2.fasta
+# Option settings: hmmsearch --tblout alpha1_helix/data/results/01_mada_hmmsearch.tblout --max alpha1_helix/data/inputs/elife-49956-supp2-v2.hmm alpha1_helix/data/inputs/NbNRC4c_HREZ_Tm2.fasta 
+# Date:            Thu Dec 24 23:05:57 2026
+# [ok]
