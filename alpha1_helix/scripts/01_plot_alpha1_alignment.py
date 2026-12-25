@@ -82,7 +82,7 @@ def plot_alignment(aln_nrc4: str, aln_hrez: str, out_prefix: Path) -> list[Path]
     end_res_hrez = max(p for p in pos_hrez[:n_cols] if p is not None)
 
     s = 1.36
-    W, H = 4.35 * s, 1.54 * s
+    W, H = 4.35 * s, 1.28 * s
     fig = plt.figure(figsize=(W, H), dpi=600, facecolor="white")
     ax = fig.add_axes([0, 0, 1, 1], facecolor="white")
     ax.set_xlim(0, W)
@@ -99,33 +99,12 @@ def plot_alignment(aln_nrc4: str, aln_hrez: str, out_prefix: Path) -> list[Path]
     def col_cx(c: int) -> float:
         return x_grid0 + (c - 0.5) * cell_w
 
-    y_mada_lbl  = 1.42 * s
-    y_mada_line = 1.31 * s
-    y_ref_lbl   = 1.15 * s
+    y_ref_lbl   = 1.13 * s
     cell_h      = 0.22 * s
     y_hrez_bot  = 0.59 * s
     y_nrc4_bot  = y_hrez_bot + cell_h
     y_mut_lbl   = 0.34 * s
     y_key_y     = 0.10 * s
-
-    ax.text(
-        0.5 * (x_grid0 + x_grid1),
-        y_mada_lbl,
-        "MADA motif (NbNRC4)",
-        ha="center",
-        va="center",
-        fontsize=8.2 * s,
-        color=COL_TEXT_BLK,
-    )
-    tick_h = 0.035 * s
-    ax.plot(
-        [x_grid0, x_grid0, x_grid1, x_grid1],
-        [y_mada_line - tick_h, y_mada_line, y_mada_line, y_mada_line - tick_h],
-        color=COL_TEXT_BLK,
-        lw=0.85 * s,
-        solid_capstyle="butt",
-        zorder=3,
-    )
 
     y_nrc4_cy = y_nrc4_bot + cell_h / 2.0
     y_hrez_cy = y_hrez_bot + cell_h / 2.0

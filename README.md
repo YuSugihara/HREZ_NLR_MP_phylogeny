@@ -1,12 +1,12 @@
 # HREZ NLR and movement protein phylogeny workflows
 
-This repository documents the phylogenetic and sequence analyses of (1) HREZ, Tm-2², and plant NLR proteins, (2) movement proteins (MPs) from representative members of the family *Virgaviridae*, and (3) the N-terminal α1-helix MADA motif and alignment of HREZ. It contains the processed inputs, intermediate files, final trees, annotation files, and commands used for the corresponding analyses.
+This repository documents the phylogenetic and sequence analyses of (1) HREZ, Tm-2², and plant NLR proteins, (2) movement proteins (MPs) from representative members of the family *Virgaviridae*, and (3) the N-terminal α1-helix alignment of NbNRC4c and HREZ. It contains the processed inputs, intermediate files, final trees, annotation files, and commands used for the corresponding analyses.
 
 ## Repository contents
 
 - [HREZ and Tm-2² NLR phylogeny (including zoomed-in branches)](NLR/)
 - [*Virgaviridae* movement protein phylogeny](MP/)
-- [HREZ N-terminal α1-helix MADA HMM search and alignment](alpha1_helix/)
+- [NbNRC4c and HREZ N-terminal α1-helix alignment](alpha1_helix/)
 - [Full-length HREZ protein sequence](NLR/data/inputs/hrez/HREZ_full_length_protein.fasta)
 
 ## Software used
@@ -20,7 +20,6 @@ This repository documents the phylogenetic and sequence analyses of (1) HREZ, Tm
 | [ETE Toolkit (`ete4`)](https://github.com/etetoolkit/ete) | 4.3.0 |
 | [iTOL](https://itol.embl.de/) | 6 |
 | [MAFFT](https://mafft.cbrc.jp/alignment/software/) | 7.526 |
-| [HMMER](http://hmmer.org/) | 3.4 |
 | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) | 1.11.0 |
 | [SeqTK](https://github.com/lh3/seqtk) | 1.5-r133 |
 | [IQ-TREE](https://iqtree.github.io/) | 2.3.6 |
