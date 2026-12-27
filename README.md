@@ -4,7 +4,7 @@ This repository documents the phylogenetic and sequence analyses of (1) HREZ, Tm
 
 ## Repository contents
 
-- [HREZ and Tm-2² NLR phylogeny (including zoomed-in branches)](NLR/)
+- [HREZ and Tm-2² NLR phylogeny (including expanded views of the HREZ and Tm-2² branches)](NLR/)
 - [*Virgaviridae* movement protein phylogeny](MP/)
 - [NbNRC4c and HREZ N-terminal α1-helix alignment](alpha1_helix/)
 - [Full-length HREZ protein sequence](NLR/data/inputs/hrez/HREZ_full_length_protein.fasta)

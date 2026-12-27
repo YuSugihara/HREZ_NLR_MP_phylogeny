@@ -147,9 +147,9 @@ Outputs:
 
 Upload the midpoint-rooted tree from Step 06 to [iTOL v6](https://itol.embl.de/), followed by the tip-symbol file from Step 07 and the tree-color file from Step 08.
 
-## Step 10: Extract and plot zoomed-in HREZ and Tm-2² branches
+## Step 10: Extract and plot expanded views of the HREZ and Tm-2² branches
 
-Extract the Solanaceae branches containing HREZ (78 tips, branch support = 0.999) and Tm-2² (40 tips, branch support = 1.0) from the midpoint-rooted tree while preserving the original topology, branch lengths, and branch support values, and plot the zoomed-in views.
+Extract the Solanaceae branches containing HREZ (78 tips, branch support = 0.999) and Tm-2² (40 tips, branch support = 1.0) from the midpoint-rooted tree while preserving the original topology, branch lengths, and branch support values, and plot the expanded views.
 
 ```bash
 python3 NLR/scripts/10_extract_hrez_tm2_branches.py \
